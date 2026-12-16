@@ -1,0 +1,124 @@
+{
+  "name": "PLANTILLA Hijo: hace el trabajo y siempre responde",
+  "flow": [
+    {
+      "id": 1,
+      "module": "chain:ChainReceiver",
+      "version": 1,
+      "parameters": {
+        "type": null
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Recibe el ID de la tarea"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "task/{{1.taskID}}",
+        "method": "GET",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [
+          {
+            "key": "fields",
+            "value": "ID,name,status"
+          }
+        ],
+        "body": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Lee la tarea"
+        }
+      },
+      "onerror": [
+        {
+          "id": 20,
+          "module": "chain:ChainRespond",
+          "version": 1,
+          "parameters": {
+            "type": null
+          },
+          "mapper": {
+            "ok": "false",
+            "detalle": "No se pudo leer la tarea"
+          },
+          "metadata": {
+            "designer": {
+              "x": 300,
+              "y": 300,
+              "name": "Responde también si falla"
+            }
+          }
+        },
+        {
+          "id": 21,
+          "module": "builtin:Ignore",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 600,
+              "y": 300,
+              "name": "Termina sin apagar el escenario"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "module": "chain:ChainRespond",
+      "version": 1,
+      "parameters": {
+        "type": null
+      },
+      "mapper": {
+        "ok": "true",
+        "detalle": "{{2.body.data.name}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Responde al padre"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

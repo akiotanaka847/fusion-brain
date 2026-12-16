@@ -1,0 +1,156 @@
+{
+  "name": "PLANTILLA Traer todas las páginas de una API",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "auth": null,
+        "handleErrors": true
+      },
+      "mapper": {
+        "url": "https://api.ejemplo.com/v1/items?limit=1",
+        "method": "get",
+        "headers": [],
+        "qs": [],
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": true,
+        "followRedirect": true,
+        "rejectUnauthorized": true,
+        "useQuerystring": false,
+        "gzip": true,
+        "useMtls": false,
+        "timeout": "",
+        "retryCount": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Pregunta cuántos hay"
+        }
+      },
+      "onerror": [
+        {
+          "id": 10,
+          "module": "builtin:Rollback",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 0,
+              "y": 300,
+              "name": "Falla visible"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicRepeater",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "start": "0",
+        "repeats": "{{min(ceil(1.data.total / 100); 50)}}",
+        "step": "100"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Una vuelta por página, 50 como máximo"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "auth": null,
+        "handleErrors": true
+      },
+      "mapper": {
+        "url": "https://api.ejemplo.com/v1/items?limit=100&offset={{2.i}}",
+        "method": "get",
+        "headers": [],
+        "qs": [],
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": true,
+        "followRedirect": true,
+        "rejectUnauthorized": true,
+        "useQuerystring": false,
+        "gzip": true,
+        "useMtls": false,
+        "timeout": "",
+        "retryCount": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Trae la página"
+        }
+      },
+      "onerror": [
+        {
+          "id": 30,
+          "module": "builtin:Rollback",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 600,
+              "y": 300,
+              "name": "Falla visible: sin páginas faltantes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "module": "util:TextAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 2,
+        "rowSeparator": "other",
+        "otherRowSeparator": ","
+      },
+      "mapper": {
+        "value": "{{join(map(3.data.items; \"id\"); \",\")}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0,
+          "name": "Junta los ID de todas las páginas"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

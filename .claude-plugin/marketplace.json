@@ -1,0 +1,14 @@
+{
+  "name": "fusion-brain",
+  "description": "Cerebro de Adobe Workfront Fusion para Claude Code",
+  "owner": {
+    "name": "Akio Tanaka"
+  },
+  "plugins": [
+    {
+      "name": "fusion-brain",
+      "source": "./plugins/fusion-brain",
+      "description": "Cerebro de Adobe Workfront Fusion: construye flujos (JSON o por MCP), analiza blueprints y cuellos de botella, conecta APIs y agentes de IA, guía al desarrollador y aprende de lo que se le enseña"
+    }
+  ]
+}

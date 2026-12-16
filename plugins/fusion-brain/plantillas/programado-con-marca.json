@@ -1,0 +1,189 @@
+{
+  "name": "PLANTILLA Procesar lo pendiente una sola vez",
+  "flow": [
+    {
+      "id": 1,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "optask/search",
+        "method": "GET",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [
+          {
+            "key": "projectID",
+            "value": "ID_DEL_PROYECTO"
+          },
+          {
+            "key": "statusEquatesWith",
+            "value": "NEW"
+          },
+          {
+            "key": "extRefID_Mod",
+            "value": "isnull"
+          },
+          {
+            "key": "fields",
+            "value": "ID,name,description,extRefID"
+          },
+          {
+            "key": "ID_Sort",
+            "value": "asc"
+          },
+          {
+            "key": "$$LIMIT",
+            "value": "50"
+          }
+        ],
+        "body": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Busca lo pendiente"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{1.body.data}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Una solicitud a la vez"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "jsonata:JSONata",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "data": {
+          "id": "{{2.ID}}",
+          "nombre": "{{2.name}}"
+        },
+        "expression": "$string({\"id\": id, \"nombre\": nombre})",
+        "stringifyOutput": "false"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Arma el cuerpo"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "auth": null,
+        "handleErrors": true
+      },
+      "mapper": {
+        "url": "https://api.ejemplo.com/v1/items",
+        "method": "post",
+        "headers": [],
+        "qs": [],
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": true,
+        "followRedirect": true,
+        "rejectUnauthorized": true,
+        "useQuerystring": false,
+        "gzip": true,
+        "useMtls": false,
+        "timeout": "",
+        "retryCount": "",
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{{3.output}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0,
+          "name": "Envía al otro sistema"
+        }
+      },
+      "onerror": [
+        {
+          "id": 40,
+          "module": "builtin:Ignore",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 900,
+              "y": 300,
+              "name": "Termina sin apagar el escenario"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "optask/{{2.ID}}",
+        "method": "PUT",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [],
+        "body": "{\"extRefID\": \"ENVIADO {{formatDate(now; \"YYYY-MM-DD\")}}\"}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0,
+          "name": "Deja la marca de procesado"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

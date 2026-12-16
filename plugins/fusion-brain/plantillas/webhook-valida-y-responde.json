@@ -1,0 +1,221 @@
+{
+  "name": "PLANTILLA Recibir un pedido, enviarlo a una API y responder",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": null,
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Recibe el pedido"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "parameters": {
+        "else": 1
+      },
+      "mapper": null,
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "¿Vienen los datos obligatorios?"
+        }
+      },
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 3,
+              "module": "jsonata:JSONata",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "data": {
+                  "id": "{{1.id}}",
+                  "nombre": "{{1.nombre}}"
+                },
+                "expression": "$string({\"id\": id, \"nombre\": nombre})",
+                "stringifyOutput": "false"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 600,
+                  "y": -150,
+                  "name": "Arma el cuerpo"
+                }
+              },
+              "filter": {
+                "name": "Trae id y nombre",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{1.id}}",
+                      "o": "exist"
+                    },
+                    {
+                      "a": "{{1.nombre}}",
+                      "o": "exist"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "id": 4,
+              "module": "http:ActionSendDataAPIKeyAuth",
+              "version": 3,
+              "parameters": {
+                "auth": null,
+                "handleErrors": true
+              },
+              "mapper": {
+                "url": "https://api.ejemplo.com/v1/items",
+                "method": "post",
+                "headers": [],
+                "qs": [],
+                "serializeUrl": false,
+                "shareCookies": false,
+                "parseResponse": true,
+                "followRedirect": true,
+                "rejectUnauthorized": true,
+                "useQuerystring": false,
+                "gzip": true,
+                "useMtls": false,
+                "timeout": "",
+                "retryCount": "",
+                "bodyType": "raw",
+                "contentType": "application/json",
+                "data": "{{3.output}}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": -150,
+                  "name": "Envía a la API"
+                }
+              },
+              "onerror": [
+                {
+                  "id": 40,
+                  "module": "gateway:WebhookRespond",
+                  "version": 1,
+                  "parameters": {},
+                  "mapper": {
+                    "status": "502",
+                    "headers": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\"ok\": false, \"error\": \"El sistema destino no respondió. Reintentar en unos minutos.\"}"
+                  },
+                  "metadata": {
+                    "designer": {
+                      "x": 900,
+                      "y": 100,
+                      "name": "Avisa que la API falló"
+                    }
+                  }
+                },
+                {
+                  "id": 41,
+                  "module": "builtin:Ignore",
+                  "version": 1,
+                  "parameters": {},
+                  "mapper": null,
+                  "metadata": {
+                    "designer": {
+                      "x": 1200,
+                      "y": 100,
+                      "name": "Termina sin apagar el escenario"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": "200",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\"ok\": true}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 1200,
+                  "y": -150,
+                  "name": "Responde que salió bien"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 6,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": "400",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\"ok\": false, \"error\": \"Faltan id o nombre.\"}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 600,
+                  "y": 300,
+                  "name": "Dice qué falta"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": "PLANTILLA Enviar muchos registros en una sola llamada",
+  "flow": [
+    {
+      "id": 1,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "project/search",
+        "method": "GET",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [
+          {
+            "key": "status",
+            "value": "CUR"
+          },
+          {
+            "key": "fields",
+            "value": "ID,name,plannedCompletionDate"
+          },
+          {
+            "key": "ID_Sort",
+            "value": "asc"
+          },
+          {
+            "key": "$$LIMIT",
+            "value": "2000"
+          }
+        ],
+        "body": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Trae los proyectos activos"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "jsonata:JSONata",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "data": {
+          "filas": "{{1.body.data}}"
+        },
+        "expression": "$string({\"items\": [filas.{\"id\": ID, \"nombre\": name, \"fin\": plannedCompletionDate}] })",
+        "stringifyOutput": "false"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Arma el lote completo"
+        }
+      },
+      "filter": {
+        "name": "Hay proyectos",
+        "conditions": [
+          [
+            {
+              "a": "{{length(1.body.data)}}",
+              "o": "number:greater",
+              "b": "0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "auth": null,
+        "handleErrors": true
+      },
+      "mapper": {
+        "url": "https://api.ejemplo.com/v1/items/lote",
+        "method": "post",
+        "headers": [],
+        "qs": [],
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": true,
+        "followRedirect": true,
+        "rejectUnauthorized": true,
+        "useQuerystring": false,
+        "gzip": true,
+        "useMtls": false,
+        "timeout": "",
+        "retryCount": "",
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{{2.output}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Envía el lote"
+        }
+      },
+      "onerror": [
+        {
+          "id": 30,
+          "module": "builtin:Rollback",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 600,
+              "y": 300,
+              "name": "Falla visible: nada quedó a medias"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

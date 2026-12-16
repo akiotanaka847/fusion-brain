@@ -1,0 +1,112 @@
+{
+  "name": "PLANTILLA Padre: pide el trabajo a un escenario hijo",
+  "flow": [
+    {
+      "id": 1,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "task/search",
+        "method": "GET",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [
+          {
+            "key": "status",
+            "value": "NEW"
+          },
+          {
+            "key": "fields",
+            "value": "ID,name"
+          },
+          {
+            "key": "ID_Sort",
+            "value": "asc"
+          },
+          {
+            "key": "$$LIMIT",
+            "value": "1"
+          }
+        ],
+        "body": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Busca la tarea"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "chain:ChainCaller",
+      "version": 1,
+      "parameters": {
+        "chain": null,
+        "fireForget": false
+      },
+      "mapper": {
+        "taskID": "{{get(map(1.body.data; \"ID\"); 1)}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Llama al hijo y espera"
+        }
+      },
+      "filter": {
+        "name": "Hay una tarea",
+        "conditions": [
+          [
+            {
+              "a": "{{get(map(1.body.data; \"ID\"); 1)}}",
+              "o": "exist"
+            }
+          ]
+        ]
+      },
+      "onerror": [
+        {
+          "id": 20,
+          "module": "builtin:Rollback",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 300,
+              "y": 300,
+              "name": "Falla visible"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": false,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

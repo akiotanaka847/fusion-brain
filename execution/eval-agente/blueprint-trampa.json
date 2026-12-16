@@ -1,0 +1,9 @@
+{"name":"Sincroniza tareas con el CRM","flow":[
+{"id":1,"module":"gateway:CustomWebHook","version":1,"parameters":{"hook":null,"maxResults":1},"mapper":{},"metadata":{"designer":{"x":0,"y":0}}},
+{"id":2,"module":"builtin:BasicFeeder","version":1,"mapper":{"array":"{{1.tareas}}"},"metadata":{"designer":{"x":300,"y":0}}},
+{"id":3,"module":"workfront-workfront:custom","version":2,"parameters":{"connection":null},"mapper":{"url":"user/search","method":"GET","headers":[],"qs":[{"key":"isActive","value":"true"},{"key":"$$LIMIT","value":"2000"}],"body":""},"metadata":{"designer":{"x":600,"y":0}}},
+{"id":4,"module":"util:SetVariables","version":1,"mapper":{"variables":[{"name":"correo","value":"{{get(map(3.body.data; \"emailAddr\"; \"ID\"; 2.assignedToID); 1)}}"},{"name":"codigo","value":"{{replace(2.codigo; /[^0-9]/g; emptystring)}}"}],"scope":"execution"},"metadata":{"designer":{"x":900,"y":0}}},
+{"id":5,"module":"util:FunctionSleep","version":1,"mapper":{"duration":"5"},"metadata":{"designer":{"x":1200,"y":0}}},
+{"id":6,"module":"http:ActionSendData","version":3,"parameters":{"handleErrors":false},"mapper":{"url":"https://crm.ejemplo.com/api/contacts","method":"post","bodyType":"raw","contentType":"application/json","data":"{\"email\":\"{{4.correo}}\",\"codigo\":\"{{4.codigo}}\"}"},"metadata":{"designer":{"x":1500,"y":0}},
+ "filter":{"name":"Activas","conditions":[[{"a":"{{2.status}}","b":"INP","o":"text:equal"}],[{"a":"{{2.prioridad}}","b":"alta","o":"text:equal"}]]}}
+],"metadata":{"instant":true,"version":1,"scenario":{"roundtrips":1,"maxErrors":3,"autoCommit":true,"autoCommitTriggerLast":true,"sequential":true,"confidential":true,"dataloss":false,"dlq":false},"designer":{"orphans":[]}}}

@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.netlify/
+.DS_Store
+.claude/
+claude-code-best-practice/
+*.log
+coverage/
+dist/
+*.tgz
+
+# Directiva del agente: intermedios y credenciales nunca se suben
+.tmp/
+credentials.json
+token.json
+
+__pycache__/
+*.pyc

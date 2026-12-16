@@ -1,0 +1,18 @@
+{
+  "name": "fusion-brain",
+  "version": "2.1.0",
+  "description": "Cerebro de Adobe Workfront Fusion: construye flujos (JSON o por MCP), analiza blueprints y cuellos de botella, conecta APIs y agentes de IA, guía al desarrollador y aprende de lo que se le enseña",
+  "author": {
+    "name": "Akio Tanaka"
+  },
+  "repository": "https://github.com/akiotanaka847/fusion-brain",
+  "license": "MIT",
+  "keywords": [
+    "workfront",
+    "fusion",
+    "adobe",
+    "automatizacion",
+    "mcp",
+    "blueprint"
+  ]
+}

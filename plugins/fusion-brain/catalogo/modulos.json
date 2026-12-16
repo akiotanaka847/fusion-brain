@@ -1,0 +1,5226 @@
+{
+ "apps": {
+  "adobe-acpc": {
+   "etiqueta": "Adobe Storage"
+  },
+  "adobe-app-builder": {
+   "etiqueta": "Adobe App Builder"
+  },
+  "adobe-authenticator": {
+   "etiqueta": "Adobe Authenticator"
+  },
+  "adobe-campaign-classic": {
+   "etiqueta": "Adobe Campaign Classic"
+  },
+  "adobe-cc-libraries": {
+   "etiqueta": "Adobe CC Libraries"
+  },
+  "adobe-cx-coworker": {
+   "etiqueta": "Adobe CX Enterprise Coworker"
+  },
+  "adobe-express": {
+   "etiqueta": "Adobe Express"
+  },
+  "adobe-firefly": {
+   "etiqueta": "Adobe Firefly"
+  },
+  "adobe-fusion": {
+   "etiqueta": "Adobe Fusion"
+  },
+  "adobe-i-o-events": {
+   "etiqueta": "Adobe I/O Events"
+  },
+  "adobe-in-design": {
+   "etiqueta": "Adobe InDesign"
+  },
+  "adobe-journey-optimizer-2": {
+   "etiqueta": "Adobe Journey Optimizer"
+  },
+  "adobe-lightroom": {
+   "etiqueta": "Adobe Lightroom"
+  },
+  "adobe-lightroom-new": {
+   "etiqueta": "Adobe Firefly Lightroom"
+  },
+  "adobe-photoshop": {
+   "etiqueta": "Adobe Photoshop"
+  },
+  "adobe-substance": {
+   "etiqueta": "Adobe Substance"
+  },
+  "adobe-target": {
+   "etiqueta": "Adobe Target"
+  },
+  "adobe-user-management": {
+   "etiqueta": "Adobe User Management"
+  },
+  "adobe-workfront-approvals": {
+   "etiqueta": "Adobe Workfront Unified Review and Approvals"
+  },
+  "adobe-workfront-boards": {
+   "etiqueta": "Adobe Workfront Boards"
+  },
+  "aem-assets": {
+   "etiqueta": "AEM Assets"
+  },
+  "aem-forms": {
+   "etiqueta": "AEM Forms"
+  },
+  "airtable": {
+   "etiqueta": "Airtable"
+  },
+  "anaplan": {
+   "etiqueta": "Anaplan"
+  },
+  "archive": {
+   "definicion": true,
+   "etiqueta": "Archive",
+   "version": 1
+  },
+  "audio-video": {
+   "etiqueta": "Adobe Firefly Audio/Video"
+  },
+  "aws-s3": {
+   "etiqueta": "AWS S3"
+  },
+  "box": {
+   "etiqueta": "Box"
+  },
+  "builtin": {
+   "etiqueta": "Flow Control"
+  },
+  "chain": {
+   "etiqueta": "Chain"
+  },
+  "cloudconvert": {
+   "etiqueta": "CloudConvert"
+  },
+  "content-tagging": {
+   "etiqueta": "Adobe Content tagging"
+  },
+  "crypto": {
+   "etiqueta": "Encryptor"
+  },
+  "csv": {
+   "etiqueta": "CSV"
+  },
+  "datadog": {
+   "etiqueta": "Datadog"
+  },
+  "datastore": {
+   "etiqueta": "Data store"
+  },
+  "docx-templater": {
+   "etiqueta": "Microsoft Word Templates"
+  },
+  "draft-js": {
+   "etiqueta": "Draft.js"
+  },
+  "dropbox": {
+   "etiqueta": "Dropbox"
+  },
+  "egnyte": {
+   "etiqueta": "Egnyte"
+  },
+  "email": {
+   "etiqueta": "Email"
+  },
+  "event": {
+   "etiqueta": "Event"
+  },
+  "fcm": {
+   "etiqueta": "Firebase Cloud Messaging"
+  },
+  "fcp": {
+   "etiqueta": "Firefly Services"
+  },
+  "figma": {
+   "etiqueta": "Figma"
+  },
+  "firefly-mcp": {
+   "etiqueta": "Adobe Firefly Creative Production MCP"
+  },
+  "frame-io": {
+   "etiqueta": "Frame.io"
+  },
+  "ftp": {
+   "etiqueta": "FTP"
+  },
+  "fusion-aem-mcp": {
+   "etiqueta": "Adobe AEM MCP"
+  },
+  "fusion-marketo-mcp": {
+   "etiqueta": "Adobe Marketo Engage MCP"
+  },
+  "fusion-mcp": {
+   "etiqueta": "Adobe Fusion MCP"
+  },
+  "gateway": {
+   "definicion": true,
+   "etiqueta": "Webhooks",
+   "version": 1
+  },
+  "github": {
+   "etiqueta": "GitHub"
+  },
+  "gitlab": {
+   "etiqueta": "GitLab"
+  },
+  "google-calendar": {
+   "etiqueta": "Google Calendar"
+  },
+  "google-docs": {
+   "etiqueta": "Google Docs"
+  },
+  "google-drive": {
+   "etiqueta": "Google Drive"
+  },
+  "google-email": {
+   "etiqueta": "Gmail"
+  },
+  "google-forms": {
+   "etiqueta": "Google Forms"
+  },
+  "google-sheets": {
+   "etiqueta": "Google Sheets"
+  },
+  "google-slides": {
+   "etiqueta": "Google Slides"
+  },
+  "google-team-drive": {
+   "etiqueta": "Google Team Drive"
+  },
+  "http": {
+   "definicion": true,
+   "etiqueta": "HTTP",
+   "version": 3
+  },
+  "hubspotcrm": {
+   "etiqueta": "HubSpot CRM"
+  },
+  "image": {
+   "etiqueta": "Image"
+  },
+  "ioi-chunk": {
+   "etiqueta": "IO Integration"
+  },
+  "json": {
+   "definicion": true,
+   "etiqueta": "JSON",
+   "version": 1
+  },
+  "jsonata": {
+   "definicion": true,
+   "etiqueta": "JSONata",
+   "version": 1
+  },
+  "jwt": {
+   "etiqueta": "JWT"
+  },
+  "lexical": {
+   "etiqueta": "Lexical"
+  },
+  "markdown": {
+   "etiqueta": "Markdown"
+  },
+  "math": {
+   "etiqueta": "Math"
+  },
+  "mcp": {
+   "etiqueta": "MCP Agent"
+  },
+  "microsoft-calendar": {
+   "etiqueta": "Microsoft 365 Calendar"
+  },
+  "microsoft-email": {
+   "etiqueta": "Microsoft 365 Email (Outlook)"
+  },
+  "microsoft-excel": {
+   "definicion": true,
+   "etiqueta": "Microsoft 365 Excel",
+   "version": 2
+  },
+  "microsoft-power-bi": {
+   "etiqueta": "Microsoft Power BI"
+  },
+  "microsoft-sharepoint": {
+   "etiqueta": "Microsoft SharePoint Online",
+   "version": 2
+  },
+  "microsoft-teams": {
+   "etiqueta": "Microsoft Teams"
+  },
+  "mime": {
+   "etiqueta": "MIME"
+  },
+  "mssql": {
+   "etiqueta": "Microsoft SQL Server"
+  },
+  "onedrive": {
+   "definicion": true,
+   "etiqueta": "OneDrive",
+   "version": 2
+  },
+  "onedrive-business": {
+   "etiqueta": "OneDrive for Business"
+  },
+  "open-ai-chat-gpt": {
+   "etiqueta": "OpenAI (ChatGPT & DALL-E)"
+  },
+  "qualtrics": {
+   "etiqueta": "Qualtrics"
+  },
+  "regexp": {
+   "definicion": true,
+   "etiqueta": "Text parser",
+   "version": 1
+  },
+  "sftp": {
+   "etiqueta": "SFTP"
+  },
+  "sign": {
+   "etiqueta": "Adobe Acrobat Sign"
+  },
+  "slack": {
+   "etiqueta": "Slack"
+  },
+  "soap": {
+   "etiqueta": "SOAP"
+  },
+  "trello": {
+   "etiqueta": "Trello"
+  },
+  "util": {
+   "definicion": true,
+   "etiqueta": "Tools",
+   "version": 1
+  },
+  "veeva-vault": {
+   "etiqueta": "Veeva Vault"
+  },
+  "workfront-adobe-pdf": {
+   "definicion": true,
+   "etiqueta": "Adobe PDF Services",
+   "version": 2
+  },
+  "workfront-allocadia": {
+   "etiqueta": "Allocadia"
+  },
+  "workfront-azure-ad": {
+   "etiqueta": "Azure AD"
+  },
+  "workfront-azure-devops": {
+   "etiqueta": "Azure DevOps"
+  },
+  "workfront-bynder": {
+   "etiqueta": "Bynder DAM"
+  },
+  "workfront-cvent": {
+   "definicion": true,
+   "etiqueta": "Cvent",
+   "version": 1
+  },
+  "workfront-docu-sign": {
+   "etiqueta": "DocuSign"
+  },
+  "workfront-jira": {
+   "etiqueta": "Jira"
+  },
+  "workfront-jiracloud": {
+   "etiqueta": "Jira Cloud (Legacy)"
+  },
+  "workfront-jiraserver": {
+   "etiqueta": "Jira Server (Legacy)"
+  },
+  "workfront-maestro": {
+   "etiqueta": "Workfront Planning"
+  },
+  "workfront-mariadb": {
+   "etiqueta": "MariaDB"
+  },
+  "workfront-marketo": {
+   "etiqueta": "Marketo"
+  },
+  "workfront-mcp": {
+   "etiqueta": "Adobe Workfront MCP"
+  },
+  "workfront-microsoft-dynamics": {
+   "etiqueta": "Microsoft Dynamics"
+  },
+  "workfront-ms-dynamics-fo": {
+   "etiqueta": "Microsoft Dynamics F&O"
+  },
+  "workfront-netsuite-rest": {
+   "etiqueta": "NetSuite ERP"
+  },
+  "workfront-proof": {
+   "etiqueta": "Workfront Proof"
+  },
+  "workfront-quickbase": {
+   "etiqueta": "Quickbase"
+  },
+  "workfront-salesforce": {
+   "etiqueta": "Salesforce"
+  },
+  "workfront-sdl-managed-translat": {
+   "etiqueta": "SDL Language Cloud"
+  },
+  "workfront-service-now": {
+   "etiqueta": "ServiceNow"
+  },
+  "workfront-split-api": {
+   "etiqueta": "Split.io"
+  },
+  "workfront-widen": {
+   "etiqueta": "Widen"
+  },
+  "workfront-workday": {
+   "etiqueta": "Workday"
+  },
+  "workfront-workfront": {
+   "definicion": true,
+   "etiqueta": "Adobe Workfront",
+   "version": 2
+  },
+  "xml": {
+   "etiqueta": "XML"
+  }
+ },
+ "generado": "2026-12-15",
+ "modulos": {
+  "archive:Deflate": {
+   "definicion": true,
+   "descripcion": "Compress binary data with Deflate algorithm.",
+   "etiqueta": "Deflate",
+   "mapper": [
+    {
+     "etiqueta": "Data",
+     "nombre": "data",
+     "obligatorio": true,
+     "tipo": "buffer"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "archive:Inflate": {
+   "definicion": true,
+   "descripcion": "Decompress binary data with Inflate algorithm.",
+   "etiqueta": "Inflate",
+   "mapper": [
+    {
+     "etiqueta": "Data",
+     "nombre": "data",
+     "obligatorio": true,
+     "tipo": "buffer"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "archive:PackAggregator": {
+   "definicion": true,
+   "descripcion": "Creates a ZIP, TAR or GZIP archive from received files.",
+   "etiqueta": "Create an archive",
+   "mapper": [
+    {
+     "etiqueta": "Archive name",
+     "nombre": "archiveName",
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "File name",
+     "nombre": "fileName",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Data",
+     "nombre": "data",
+     "obligatorio": true,
+     "tipo": "buffer"
+    }
+   ],
+   "parameters": [
+    {
+     "defecto": "zip",
+     "etiqueta": "Type",
+     "nombre": "type",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "zip",
+      "tar",
+      "gzip"
+     ]
+    },
+    {
+     "etiqueta": "Comment",
+     "nombre": "comment",
+     "tipo": "text"
+    },
+    {
+     "nombre": "feeder"
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "archive:UnpackAction": {
+   "definicion": true,
+   "descripcion": "Extracts files from a ZIP or GZIP archive.",
+   "etiqueta": "Extract an archive",
+   "mapper": [
+    {
+     "etiqueta": "Data",
+     "nombre": "data",
+     "obligatorio": true,
+     "tipo": "buffer"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:BasicAggregator": {
+   "etiqueta": "Array aggregator",
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "feeder"
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:BasicFeeder": {
+   "etiqueta": "Iterator",
+   "mapper": [
+    {
+     "nombre": "array"
+    }
+   ],
+   "parameters": [],
+   "tipo": "iterador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:BasicRepeater": {
+   "etiqueta": "Repeater",
+   "mapper": [
+    {
+     "nombre": "repeats"
+    },
+    {
+     "nombre": "start"
+    },
+    {
+     "nombre": "step"
+    }
+   ],
+   "parameters": [],
+   "tipo": "iterador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:BasicRouter": {
+   "etiqueta": "Router",
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "else"
+    }
+   ],
+   "tipo": "router",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:Break": {
+   "descripcion": "Nombre aceptado por el validador de Fusion el 15 de diciembre de 2026. Falta verlo en una corrida.",
+   "etiqueta": "Break",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "directiva",
+   "versiones": [
+    1
+   ]
+  },
+  "builtin:Commit": {
+   "descripcion": "Nombre aceptado por el validador de Fusion el 15 de diciembre de 2026. Falta verlo en una corrida.",
+   "etiqueta": "Commit",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "directiva",
+   "versiones": [
+    1
+   ]
+  },
+  "builtin:Ignore": {
+   "etiqueta": "Ignore",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "directiva",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "builtin:Resume": {
+   "descripcion": "Nombre aceptado por el validador de Fusion el 15 de diciembre de 2026. Falta verlo en una corrida.",
+   "etiqueta": "Resume",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "directiva",
+   "versiones": [
+    1
+   ]
+  },
+  "builtin:Rollback": {
+   "etiqueta": "Rollback",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "directiva",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "chain:ChainCaller": {
+   "etiqueta": "Call a child scenario",
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "chain"
+    },
+    {
+     "nombre": "fireForget"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "chain:ChainReceiver": {
+   "etiqueta": "Receive data from parent",
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "type"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "chain:ChainRespond": {
+   "etiqueta": "Return response to parent",
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "type"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "csv:ParseCSV": {
+   "mapper": [
+    {
+     "nombre": "csv"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "colCount"
+    },
+    {
+     "nombre": "csvContainsHeaders"
+    },
+    {
+     "nombre": "delimiter"
+    },
+    {
+     "nombre": "delimiterType"
+    },
+    {
+     "nombre": "relax"
+    }
+   ],
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "gateway:CustomWebHook": {
+   "definicion": true,
+   "descripcion": "Triggers when webhook receives data.",
+   "etiqueta": "Custom webhook",
+   "instantaneo": true,
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Webhook",
+     "nombre": "hook",
+     "obligatorio": true,
+     "tipo": "hook"
+    },
+    {
+     "etiqueta": "Maximum number of results",
+     "nombre": "maxResults",
+     "tipo": "number"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "gateway:WebhookRespond": {
+   "definicion": true,
+   "descripcion": "Creates a response to the webhook.",
+   "etiqueta": "Webhook response",
+   "mapper": [
+    {
+     "defecto": 200,
+     "etiqueta": "Status",
+     "nombre": "status",
+     "obligatorio": true,
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Body",
+     "nombre": "body",
+     "tipo": "any"
+    },
+    {
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Custom headers",
+     "nombre": "headers",
+     "tipo": "array"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "http:ActionGetFile": {
+   "definicion": true,
+   "descripcion": "Downloads a file from a given URL.",
+   "etiqueta": "Get a file",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "tipo": "hidden"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionResolveTargetURL": {
+   "definicion": true,
+   "descripcion": "Resolves a chain of HTTP redirects and returns a target URL.",
+   "etiqueta": "Resolve a target URL",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "head",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "head",
+      "get"
+     ]
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionSendData": {
+   "definicion": true,
+   "descripcion": "Sends an HTTP(S) request to a specified URL and processes the response.",
+   "etiqueta": "Make a request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "User name",
+     "nombre": "authUser",
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Password",
+     "nombre": "authPass",
+     "tipo": "password"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "nombre": "followAllRedirects"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ],
+   "visto": true
+  },
+  "http:ActionSendDataAPIKeyAuth": {
+   "definicion": true,
+   "descripcion": "Sends an HTTPS request to a specified URL that requires API Key Auth authorization and processes the response.",
+   "etiqueta": "Make a API Key Auth request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Credentials",
+     "nombre": "auth",
+     "obligatorio": true,
+     "tipo": "keychain"
+    },
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionSendDataBasicAuth": {
+   "definicion": true,
+   "descripcion": "Sends an HTTP(S) request to a specified URL that requires Basic Auth authorization and processes the response.",
+   "etiqueta": "Make a Basic Auth request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Credentials",
+     "nombre": "key",
+     "obligatorio": true,
+     "tipo": "keychain"
+    },
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionSendDataClientCertAuth": {
+   "definicion": true,
+   "descripcion": "Sends an HTTPS request to a specified URL that requires Client Certificate Auth authorization and processes the response.",
+   "etiqueta": "Make a Client Certificate Auth request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Credentials",
+     "nombre": "auth",
+     "obligatorio": true,
+     "tipo": "keychain"
+    },
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionSendDataJWT": {
+   "definicion": true,
+   "descripcion": "Sends an HTTP(S) request to a specified URL using a JSON Web Token (JWT) for authorization and processes the response.",
+   "etiqueta": "Make a JWT request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "JWT Payload (Claims)",
+     "nombre": "payload",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Sign Options",
+     "nombre": "jwtOptions",
+     "tipo": "array"
+    },
+    {
+     "defecto": "Authorization",
+     "etiqueta": "Header Name",
+     "nombre": "headerName",
+     "tipo": "text"
+    },
+    {
+     "defecto": "Bearer",
+     "etiqueta": "Token Type",
+     "nombre": "tokenType",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "account",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ]
+  },
+  "http:ActionSendDataOAuth": {
+   "definicion": true,
+   "descripcion": "Sends an HTTP(S) request to a specified URL that requires OAuth 2.0 authorization and processes the response.",
+   "etiqueta": "Make an OAuth 2.0 request",
+   "mapper": [
+    {
+     "etiqueta": "URL",
+     "nombre": "url",
+     "obligatorio": true,
+     "tipo": "url"
+    },
+    {
+     "defecto": "get",
+     "etiqueta": "Method",
+     "nombre": "method",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "get",
+      "head",
+      "post",
+      "put",
+      "patch",
+      "delete",
+      "query"
+     ]
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Headers",
+     "nombre": "headers",
+     "tipo": "array"
+    },
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Query String",
+     "nombre": "qs",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Body type",
+     "nombre": "bodyType",
+     "tipo": "select",
+     "valores": [
+      "raw",
+      "x_www_form_urlencoded",
+      "multipart_form_data"
+     ]
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Content type",
+     "nombre": "contentType",
+     "tipo": "select",
+     "valores": [
+      "text/plain",
+      "application/json",
+      "application/xml",
+      "text/xml",
+      "text/html",
+      "custom"
+     ]
+    },
+    {
+     "cuando": "contentType = custom",
+     "etiqueta": "Value",
+     "nombre": "customContentType",
+     "tipo": "text"
+    },
+    {
+     "cuando": "bodyType = raw",
+     "etiqueta": "Request content",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "cuando": "bodyType = x_www_form_urlencoded",
+     "elementos": [
+      "key",
+      "value"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formFields",
+     "tipo": "array"
+    },
+    {
+     "cuando": "bodyType = multipart_form_data",
+     "elementos": [
+      "fieldType"
+     ],
+     "etiqueta": "Fields",
+     "nombre": "formDataFields",
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Parse response",
+     "nombre": "parseResponse",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Timeout",
+     "nombre": "timeout",
+     "tipo": "uinteger"
+    },
+    {
+     "etiqueta": "Retry Count",
+     "nombre": "retryCount",
+     "tipo": "uinteger"
+    },
+    {
+     "elementos": [
+      "code"
+     ],
+     "etiqueta": "Additional Retry Status Codes",
+     "nombre": "additionalRetryStatusCodes",
+     "tipo": "array"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Share cookies with other HTTP modules",
+     "nombre": "shareCookies",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Self-signed certificate",
+     "nombre": "ca",
+     "tipo": "cert"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Reject connections that are using unverified (self-signed) certificates",
+     "nombre": "rejectUnauthorized",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Follow redirect",
+     "nombre": "followRedirect",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Disable serialization of multiple same query string keys as arrays",
+     "nombre": "useQuerystring",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Request compressed content",
+     "nombre": "gzip",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Use Mutual TLS",
+     "nombre": "useMtls",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "nombre": "serializeUrl"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "account",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "etiqueta": "Evaluate all states as errors (except for 2xx and 3xx )",
+     "nombre": "handleErrors",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    3
+   ],
+   "visto": true
+  },
+  "http:FeederHeaders": {
+   "definicion": true,
+   "descripcion": "Retrieves each header from the HTTP module separately.",
+   "etiqueta": "Retrieve headers",
+   "mapper": [
+    {
+     "nombre": "array",
+     "tipo": "array"
+    }
+   ],
+   "parameters": [],
+   "tipo": "iterador",
+   "versiones": [
+    3
+   ]
+  },
+  "json:AggregateToJSON": {
+   "definicion": true,
+   "etiqueta": "Aggregate to JSON",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Data structure",
+     "nombre": "type",
+     "obligatorio": true,
+     "tipo": "udt"
+    },
+    {
+     "etiqueta": "Indentation",
+     "nombre": "space",
+     "tipo": "select",
+     "valores": [
+      "tab",
+      "2",
+      "4"
+     ]
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ]
+  },
+  "json:CreateJSON": {
+   "definicion": true,
+   "etiqueta": "Create JSON",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Data structure",
+     "nombre": "type",
+     "obligatorio": true,
+     "tipo": "udt"
+    },
+    {
+     "etiqueta": "Indentation",
+     "nombre": "space",
+     "tipo": "select",
+     "valores": [
+      "tab",
+      "2",
+      "4"
+     ]
+    }
+   ],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "json:JSONtoXML": {
+   "definicion": true,
+   "etiqueta": "Convert JSON to XML",
+   "mapper": [
+    {
+     "etiqueta": "JSON string",
+     "nombre": "json",
+     "obligatorio": true,
+     "tipo": "text"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "json:ParseJSON": {
+   "definicion": true,
+   "etiqueta": "Parse JSON",
+   "mapper": [
+    {
+     "etiqueta": "JSON string",
+     "nombre": "json",
+     "obligatorio": true,
+     "tipo": "text"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Data structure",
+     "nombre": "type",
+     "tipo": "udt"
+    }
+   ],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "json:TransformToJSON": {
+   "definicion": true,
+   "descripcion": "Transforms any object to JSON.",
+   "etiqueta": "Transform to JSON",
+   "mapper": [
+    {
+     "etiqueta": "Object",
+     "nombre": "object",
+     "tipo": "any"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Indentation",
+     "nombre": "space",
+     "tipo": "select",
+     "valores": [
+      "tab",
+      "2",
+      "4"
+     ]
+    }
+   ],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "jsonata:JSONata": {
+   "definicion": true,
+   "descripcion": "Transforms and manipulates JSON data using powerful JSONata expressions",
+   "etiqueta": "Evaluate",
+   "mapper": [
+    {
+     "etiqueta": "Expression",
+     "nombre": "expression",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Data",
+     "nombre": "data",
+     "obligatorio": true,
+     "tipo": "any"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Stringify output",
+     "nombre": "stringifyOutput",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "jsonata:jsonataMcp": {
+   "definicion": true,
+   "descripcion": "Generates JSONata expressions by analyzing provided input and output JSON structures",
+   "etiqueta": "JSONata MCP",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "microsoft-email:createAndSendAMessage": {
+   "mapper": [
+    {
+     "nombre": "attachments"
+    },
+    {
+     "nombre": "content"
+    },
+    {
+     "nombre": "contentType"
+    },
+    {
+     "nombre": "importance"
+    },
+    {
+     "nombre": "subject"
+    },
+    {
+     "nombre": "toRecipients"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "connection"
+    }
+   ],
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-email:downloadAnAttachment": {
+   "mapper": [
+    {
+     "nombre": "attachment"
+    },
+    {
+     "nombre": "message"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "connection"
+    }
+   ],
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-email:listAttachments": {
+   "mapper": [
+    {
+     "nombre": "limit"
+    },
+    {
+     "nombre": "message"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "connection"
+    }
+   ],
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-email:watchMessages": {
+   "mapper": [],
+   "parameters": [
+    {
+     "nombre": "connection"
+    },
+    {
+     "nombre": "folder"
+    },
+    {
+     "nombre": "limit"
+    },
+    {
+     "nombre": "search"
+    },
+    {
+     "nombre": "select"
+    }
+   ],
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:addATable": {
+   "definicion": true,
+   "descripcion": "Adds a new table.",
+   "etiqueta": "Add a Table",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:addATableRow": {
+   "definicion": true,
+   "descripcion": "Adds a new table row.",
+   "etiqueta": "Add a Table Row",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:addAWorksheet": {
+   "definicion": true,
+   "descripcion": "Adds a new worksheet to a workbook.",
+   "etiqueta": "Add a Worksheet",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:addAWorksheetRow": {
+   "definicion": true,
+   "descripcion": "Adds a new worksheet row.",
+   "etiqueta": "Add a Worksheet Row",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:deleteATable": {
+   "definicion": true,
+   "descripcion": "Deletes a table.",
+   "etiqueta": "Delete a Table",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:deleteAWorksheetRow": {
+   "definicion": true,
+   "descripcion": "Deletes a worksheet row.",
+   "etiqueta": "Delete a Worksheet Row",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:getATable": {
+   "definicion": true,
+   "descripcion": "Gets the metadata of a specified table.",
+   "etiqueta": "Get a Table",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:getAnWorkbook": {
+   "definicion": true,
+   "descripcion": "Downloads the content of a specified Excel workbook.",
+   "etiqueta": "Download a Workbook",
+   "mapper": [
+    {
+     "nombre": "select"
+    },
+    {
+     "nombre": "workbookId"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:listTableRows": {
+   "definicion": true,
+   "descripcion": "Retrieves a list of all table rows in a workbook.",
+   "etiqueta": "List Table Rows",
+   "mapper": [
+    {
+     "nombre": "limit"
+    },
+    {
+     "nombre": "table"
+    },
+    {
+     "nombre": "workbook"
+    },
+    {
+     "nombre": "worksheet"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:listTables": {
+   "definicion": true,
+   "descripcion": "Retrieves a list of all table objects.",
+   "etiqueta": "List Tables",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:listWorkbooks": {
+   "definicion": true,
+   "descripcion": "Searches for Excel workbooks",
+   "etiqueta": "Search Workbooks",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:listWorksheetRows": {
+   "definicion": true,
+   "descripcion": "Retrieves a list of worksheet rows.",
+   "etiqueta": "List Worksheet Rows",
+   "mapper": [
+    {
+     "nombre": "emptyRow"
+    },
+    {
+     "nombre": "limit"
+    },
+    {
+     "nombre": "workbook"
+    },
+    {
+     "nombre": "worksheet"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:listWorksheets": {
+   "definicion": true,
+   "descripcion": "Retrieves a list of worksheet objects.",
+   "etiqueta": "List Worksheets",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:makeApiCall": {
+   "definicion": true,
+   "descripcion": "Performs an arbitrary authorized API call.",
+   "etiqueta": "Make an API Call",
+   "mapper": [
+    {
+     "nombre": "body"
+    },
+    {
+     "nombre": "headers"
+    },
+    {
+     "nombre": "method"
+    },
+    {
+     "nombre": "qs"
+    },
+    {
+     "nombre": "url"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:retrieveAData": {
+   "definicion": true,
+   "descripcion": "Retrieves data for a given range.",
+   "etiqueta": "Retrieve Data",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:updateATable": {
+   "definicion": true,
+   "descripcion": "Updates an existing table.",
+   "etiqueta": "Update a Table",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:updateAWorksheetRow": {
+   "definicion": true,
+   "descripcion": "Updates an existing worksheet row.",
+   "etiqueta": "Update a Worksheet Row",
+   "mapper": [
+    {
+     "nombre": "id"
+    },
+    {
+     "nombre": "row"
+    },
+    {
+     "nombre": "valueType"
+    },
+    {
+     "nombre": "workbook"
+    },
+    {
+     "nombre": "worksheet"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-excel:watchTableRows": {
+   "definicion": true,
+   "descripcion": "Triggers when a new row is added to a table.",
+   "etiqueta": "Watch Table Rows",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Workbook",
+     "nombre": "workbook",
+     "tipo": "file"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Worksheet",
+     "nombre": "worksheet",
+     "tipo": "select"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Table",
+     "nombre": "table",
+     "tipo": "select"
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 2,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:watchWorkbooks": {
+   "definicion": true,
+   "descripcion": "Triggers when a workbook is created.",
+   "etiqueta": "Watch Workbooks",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Folder",
+     "nombre": "folder",
+     "tipo": "folder"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Filter",
+     "nombre": "filter",
+     "tipo": "filter",
+     "valores": [
+      "name"
+     ]
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 2,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-excel:watchWorksheetRows": {
+   "definicion": true,
+   "descripcion": "Triggers when a new row is added to a worksheet.",
+   "etiqueta": "Watch Worksheet Rows",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Workbook",
+     "nombre": "workbook",
+     "tipo": "file"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Worksheet",
+     "nombre": "worksheet",
+     "tipo": "select"
+    },
+    {
+     "cuando": "según connection",
+     "defecto": true,
+     "etiqueta": "Skip Empty Rows",
+     "nombre": "emptyRow",
+     "tipo": "boolean"
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 2,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:copyItem": {
+   "descripcion": "Copy an item to a new location on a drive",
+   "etiqueta": "Copy an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:createAFile": {
+   "descripcion": "Creates a new file.",
+   "etiqueta": "Create a File (Legacy)",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:createAFolder": {
+   "descripcion": "Creates a new folder.",
+   "etiqueta": "Create a Folder",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:createAList": {
+   "descripcion": "Creates a new list.",
+   "etiqueta": "Create a List",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:createAnItem": {
+   "descripcion": "Creates a new item.",
+   "etiqueta": "Create an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:createFile": {
+   "descripcion": "Creates a new file.",
+   "etiqueta": "Create a File",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:deleteAnItem": {
+   "descripcion": "Deletes an Item.",
+   "etiqueta": "Delete an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getAFile": {
+   "descripcion": "Returns the data of a specified file.",
+   "etiqueta": "Get a File",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getAFolder": {
+   "descripcion": "Return the data of a specified folder",
+   "etiqueta": "Get a Folder",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getAList": {
+   "descripcion": "Returns the data of a specified list.",
+   "etiqueta": "Get a List",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getAPage": {
+   "descripcion": "Returns the data of a specified page.",
+   "etiqueta": "Get a Page",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getASite": {
+   "descripcion": "Returns the data of a specified site.",
+   "etiqueta": "Get a Site",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getAnItem": {
+   "descripcion": "Returns the data of a specified item.",
+   "etiqueta": "Get an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getChanges": {
+   "descripcion": "Get changes",
+   "etiqueta": "Get Changes",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:getDetails": {
+   "descripcion": "Get an item details from the web URL",
+   "etiqueta": "Get Details",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:listItems": {
+   "descripcion": "Retrieves a list of all items in a specified list.",
+   "etiqueta": "List Items",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:listLists": {
+   "descripcion": "Retrieves a list of all lists.",
+   "etiqueta": "List Lists",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:listPages": {
+   "descripcion": "Retrieves a list of all pages.",
+   "etiqueta": "List Pages",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:makeApiCall": {
+   "descripcion": "Performs an arbitrary authorized API call.",
+   "etiqueta": "Make an API Call",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:moveItem": {
+   "descripcion": "Move an item to a new location on a drive",
+   "etiqueta": "Move an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:publishAPage": {
+   "descripcion": "Publishes the latest version of a page.",
+   "etiqueta": "Publish a Page",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:searchSites": {
+   "descripcion": "Searches for sites by the searching parameter.",
+   "etiqueta": "Search Sites",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:updateAFolderOrAFile": {
+   "descripcion": "Update the metadata of a folder or a file",
+   "etiqueta": "Update a Folder or a File",
+   "mapper": [
+    {
+     "nombre": "driveId"
+    },
+    {
+     "nombre": "fileID"
+    },
+    {
+     "nombre": "select1"
+    },
+    {
+     "nombre": "site"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "connection"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "microsoft-sharepoint:updateAnItem": {
+   "descripcion": "Updates an existing item.",
+   "etiqueta": "Update an Item",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:watchEvents": {
+   "descripcion": "Watch Events",
+   "etiqueta": "Watch Events",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:watchFolderItems": {
+   "descripcion": "Triggers when an item is created or modified.",
+   "etiqueta": "Watch Folder Items",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:watchItems": {
+   "descripcion": "Triggers when an item is created or modified.",
+   "etiqueta": "Watch Items",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:watchLists": {
+   "descripcion": "Triggers when a list is created or modified.",
+   "etiqueta": "Watch Lists",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "microsoft-sharepoint:watchPages": {
+   "descripcion": "Triggers when a page is modified.",
+   "etiqueta": "Watch Pages",
+   "mapper": [],
+   "parameters": [],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive-business:ActionUploadFile": {
+   "mapper": [
+    {
+     "nombre": "conflictBehavior"
+    },
+    {
+     "nombre": "data"
+    },
+    {
+     "nombre": "driveId"
+    },
+    {
+     "nombre": "fileName"
+    },
+    {
+     "nombre": "folderId"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "account"
+    }
+   ],
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "onedrive:copyAFile": {
+   "definicion": true,
+   "descripcion": "Copies a file into new folder location.",
+   "etiqueta": "Copy a File",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:createAFolder": {
+   "definicion": true,
+   "descripcion": "Creates a new folder.",
+   "etiqueta": "Create a Folder",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:deleteAFileFolder": {
+   "definicion": true,
+   "descripcion": "Deletes a file or folder.",
+   "etiqueta": "Delete a File/Folder",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:downloadAFile": {
+   "definicion": true,
+   "descripcion": "Downloads a specified file.",
+   "etiqueta": "Download a File",
+   "mapper": [
+    {
+     "nombre": "choose"
+    },
+    {
+     "nombre": "enter"
+    },
+    {
+     "nombre": "file"
+    },
+    {
+     "nombre": "format"
+    },
+    {
+     "nombre": "select"
+    },
+    {
+     "nombre": "select1"
+    },
+    {
+     "nombre": "drive"
+    },
+    {
+     "nombre": "site"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "onedrive:getAFileFolder": {
+   "definicion": true,
+   "descripcion": "Gets the metadata of a specified file.",
+   "etiqueta": "Get a File",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:getAShareLink": {
+   "definicion": true,
+   "descripcion": "Gets a new share link for a specified file.",
+   "etiqueta": "Get a Share Link",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:makeApiCall": {
+   "definicion": true,
+   "descripcion": "Performs an arbitrary authorized API call.",
+   "etiqueta": "Make an API Call",
+   "mapper": [
+    {
+     "nombre": "body"
+    },
+    {
+     "nombre": "headers"
+    },
+    {
+     "nombre": "method"
+    },
+    {
+     "nombre": "qs"
+    },
+    {
+     "nombre": "url"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "onedrive:moveAFileFolder": {
+   "definicion": true,
+   "descripcion": "Moves a file or folder to a new folder location.",
+   "etiqueta": "Move a File/Folder",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:searchFilesFolders": {
+   "definicion": true,
+   "descripcion": "Searches for the files or the folders.",
+   "etiqueta": "Search Files/Folders",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "onedrive:uploadAFile": {
+   "definicion": true,
+   "descripcion": "Uploads a file.",
+   "etiqueta": "Upload a File",
+   "mapper": [
+    {
+     "nombre": "conflictBehavior"
+    },
+    {
+     "nombre": "data"
+    },
+    {
+     "nombre": "enter"
+    },
+    {
+     "nombre": "filename"
+    },
+    {
+     "nombre": "folder"
+    },
+    {
+     "nombre": "select"
+    },
+    {
+     "nombre": "select1"
+    },
+    {
+     "nombre": "drive"
+    },
+    {
+     "nombre": "site"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "onedrive:watchFilesFolders": {
+   "definicion": true,
+   "descripcion": "Triggers when a file or folder is created or updated.",
+   "etiqueta": "Watch Files/Folders",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Watch Files/Folders",
+     "nombre": "choose",
+     "tipo": "select",
+     "valores": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Choose your OneDrive location",
+     "nombre": "select",
+     "tipo": "select",
+     "valores": [
+      "my",
+      "share",
+      "site",
+      "group"
+     ]
+    },
+    {
+     "cuando": "select = my",
+     "etiqueta": "Enable to Enter a Drive ID",
+     "nombre": "select1",
+     "tipo": "select",
+     "valores": [
+      "yes",
+      "no"
+     ]
+    },
+    {
+     "cuando": "select1 = yes",
+     "etiqueta": "Drive ID",
+     "nombre": "drive",
+     "tipo": "select"
+    },
+    {
+     "cuando": "select1 = yes",
+     "etiqueta": "Folder",
+     "nombre": "folder",
+     "tipo": "folder"
+    },
+    {
+     "cuando": "select1 = yes",
+     "etiqueta": "Query Search",
+     "nombre": "search",
+     "tipo": "text"
+    },
+    {
+     "cuando": "select = site",
+     "etiqueta": "Site ID",
+     "nombre": "site",
+     "tipo": "select"
+    },
+    {
+     "cuando": "select = group",
+     "etiqueta": "Group ID",
+     "nombre": "group",
+     "tipo": "select"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Choose an Item Type",
+     "nombre": "itemType",
+     "tipo": "select",
+     "valores": [
+      "file",
+      "folder",
+      "both"
+     ]
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 2,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "regexp:GetElementsFromText": {
+   "definicion": true,
+   "descripcion": "Parses elements from text based on the given pattern.",
+   "etiqueta": "Get elements from text",
+   "mapper": [
+    {
+     "etiqueta": "Input text",
+     "nombre": "text",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Pattern",
+     "nombre": "pattern",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "##emails",
+      "##dates",
+      "##html_tags",
+      "##http_urls",
+      "##ftp_urls",
+      "##key_value_pairs",
+      "##common_prices_amounts",
+      "##currency_amounts",
+      "##euro_czech_prices",
+      "##ipv4",
+      "##ipv6",
+      "##custom"
+     ]
+    },
+    {
+     "cuando": "pattern = ##custom",
+     "etiqueta": "Custom regex",
+     "nombre": "customPattern",
+     "tipo": "text"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Ignore duplicate occurrences",
+     "nombre": "ignoreDuplicitOccurences",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "regexp:HTMLParser": {
+   "definicion": true,
+   "descripcion": "Searches HTML and returns specified elements, e.g. images.",
+   "etiqueta": "Get elements from HTML",
+   "mapper": [
+    {
+     "etiqueta": "Element type",
+     "nombre": "elementType",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "img",
+      "a",
+      "iframe"
+     ]
+    },
+    {
+     "etiqueta": "HTML",
+     "nombre": "html",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Continue the execution of the route even if the module finds no matches",
+     "nombre": "continueWhenNoRes",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "regexp:HTMLToText": {
+   "definicion": true,
+   "descripcion": "Converts HTML to formatted text.",
+   "etiqueta": "HTML to text",
+   "mapper": [
+    {
+     "etiqueta": "HTML",
+     "nombre": "html",
+     "tipo": "text"
+    },
+    {
+     "defecto": "lf",
+     "etiqueta": "Line break",
+     "nombre": "newline",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "lf",
+      "crlf",
+      "cr"
+     ]
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Uppercase headings",
+     "nombre": "uppercaseHeadings",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "regexp:Parser": {
+   "definicion": true,
+   "descripcion": "Finds string elements matching a pattern (regular expression).",
+   "etiqueta": "Match pattern",
+   "mapper": [
+    {
+     "etiqueta": "Text",
+     "nombre": "text",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Pattern",
+     "nombre": "pattern",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Global match",
+     "nombre": "global",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Case sensitive",
+     "nombre": "sensitive",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Multiline",
+     "nombre": "multiline",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Singleline",
+     "nombre": "singleline",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Continue the execution of the route even if the module finds no matches",
+     "nombre": "continueWhenNoRes",
+     "obligatorio": true,
+     "tipo": "boolean"
+    }
+   ],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "regexp:Replace": {
+   "definicion": true,
+   "descripcion": "Searches a string for a specified value, or a regular expression, and returns a new string where the specified values are replaced.",
+   "etiqueta": "Replace",
+   "mapper": [
+    {
+     "etiqueta": "Pattern",
+     "nombre": "pattern",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "New value",
+     "nombre": "value",
+     "tipo": "text"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Global match",
+     "nombre": "global",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": true,
+     "etiqueta": "Case sensitive",
+     "nombre": "sensitive",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Multiline",
+     "nombre": "multiline",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "defecto": false,
+     "etiqueta": "Singleline",
+     "nombre": "singleline",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "etiqueta": "Text",
+     "nombre": "text",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:AggregateAggregator": {
+   "definicion": true,
+   "descripcion": "Aggregates selected values into a table.",
+   "etiqueta": "Table aggregator",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Column separator",
+     "nombre": "columnSeparator",
+     "tipo": "select",
+     "valores": [
+      "\n",
+      "\t",
+      "other"
+     ]
+    },
+    {
+     "cuando": "columnSeparator = other",
+     "etiqueta": "Separator",
+     "nombre": "otherColumnSeparator",
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Row separator",
+     "nombre": "rowSeparator",
+     "tipo": "select",
+     "valores": [
+      "\n",
+      "\t",
+      "other"
+     ]
+    },
+    {
+     "cuando": "rowSeparator = other",
+     "etiqueta": "Separator",
+     "nombre": "otherRowSeparator",
+     "tipo": "text"
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:BasicTrigger": {
+   "definicion": true,
+   "descripcion": "Generates bundles with their own structure.",
+   "etiqueta": "Basic trigger",
+   "mapper": [],
+   "parameters": [
+    {
+     "elementos": [
+      "spec"
+     ],
+     "etiqueta": "Bundles",
+     "nombre": "values",
+     "obligatorio": true,
+     "tipo": "array"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:ComposeTransformer": {
+   "definicion": true,
+   "descripcion": "Composes a string for easier mapping of scenarios.",
+   "etiqueta": "Compose a string",
+   "mapper": [
+    {
+     "etiqueta": "Text",
+     "nombre": "value",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:FunctionAggregator": {
+   "definicion": true,
+   "descripcion": "Applies the aggregate function to selected rows.",
+   "etiqueta": "Numeric aggregator",
+   "mapper": [],
+   "obsoleto": true,
+   "parameters": [
+    {
+     "etiqueta": "Aggregate function",
+     "nombre": "fn",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "avg",
+      "sum",
+      "count",
+      "max",
+      "min"
+     ]
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:FunctionAggregator2": {
+   "definicion": true,
+   "descripcion": "Applies the aggregate function to selected rows.",
+   "etiqueta": "Numeric aggregator",
+   "mapper": [
+    {
+     "etiqueta": "Value",
+     "nombre": "value",
+     "tipo": "number"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Aggregate function",
+     "nombre": "fn",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "avg",
+      "sum",
+      "count",
+      "max",
+      "min"
+     ]
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:FunctionIncrement": {
+   "definicion": true,
+   "descripcion": "Returns a value of 1 after first run. Every subsequent run will increment the returned value by 1.",
+   "etiqueta": "Increment function",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Reset a value",
+     "nombre": "reset",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "run",
+      "execution",
+      "scenario"
+     ]
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:FunctionSleep": {
+   "definicion": true,
+   "descripcion": "Delays execution for a specified period of time.",
+   "etiqueta": "Sleep",
+   "mapper": [
+    {
+     "defecto": 1,
+     "etiqueta": "Delay",
+     "nombre": "duration",
+     "obligatorio": true,
+     "tipo": "uinteger"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:GetVariable": {
+   "definicion": true,
+   "descripcion": "Get the value of a previously stored variable.",
+   "etiqueta": "Get variable",
+   "mapper": [
+    {
+     "etiqueta": "Variable name",
+     "nombre": "name",
+     "obligatorio": true,
+     "tipo": "text"
+    }
+   ],
+   "obsoleto": true,
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "util:GetVariable2": {
+   "definicion": true,
+   "descripcion": "Get the value of a previously stored variable.",
+   "etiqueta": "Get variable",
+   "mapper": [
+    {
+     "etiqueta": "Variable name",
+     "nombre": "name",
+     "obligatorio": true,
+     "tipo": "text"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:GetVariables": {
+   "definicion": true,
+   "descripcion": "Get values of a previously stored variables.",
+   "etiqueta": "Get multiple variables",
+   "mapper": [
+    {
+     "etiqueta": "Variables",
+     "nombre": "variables",
+     "obligatorio": true,
+     "tipo": "array"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "util:SetVariable": {
+   "definicion": true,
+   "descripcion": "Sets the value of the variable.",
+   "etiqueta": "Set variable",
+   "mapper": [
+    {
+     "etiqueta": "Variable name",
+     "nombre": "name",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "defecto": "roundtrip",
+     "etiqueta": "Variable lifetime",
+     "nombre": "scope",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "roundtrip",
+      "execution"
+     ]
+    },
+    {
+     "etiqueta": "Variable value",
+     "nombre": "value",
+     "tipo": "any"
+    }
+   ],
+   "obsoleto": true,
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "util:SetVariable2": {
+   "definicion": true,
+   "descripcion": "Sets the value of the variable.",
+   "etiqueta": "Set variable",
+   "mapper": [
+    {
+     "etiqueta": "Variable name",
+     "nombre": "name",
+     "obligatorio": true,
+     "tipo": "text"
+    },
+    {
+     "defecto": "roundtrip",
+     "etiqueta": "Variable lifetime",
+     "nombre": "scope",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "roundtrip",
+      "execution"
+     ]
+    },
+    {
+     "etiqueta": "Variable value",
+     "nombre": "value",
+     "tipo": "any"
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:SetVariables": {
+   "definicion": true,
+   "descripcion": "Sets the value of multiple variables.",
+   "etiqueta": "Set multiple variables",
+   "mapper": [
+    {
+     "elementos": [
+      "name",
+      "value"
+     ],
+     "etiqueta": "Variables",
+     "nombre": "variables",
+     "tipo": "array"
+    },
+    {
+     "defecto": "roundtrip",
+     "etiqueta": "Variable lifetime",
+     "nombre": "scope",
+     "obligatorio": true,
+     "tipo": "select",
+     "valores": [
+      "roundtrip",
+      "execution"
+     ]
+    }
+   ],
+   "parameters": [],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:Switcher": {
+   "definicion": true,
+   "descripcion": "Switches the output based on the input.",
+   "etiqueta": "Switch",
+   "mapper": [
+    {
+     "etiqueta": "Input",
+     "nombre": "input",
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Use regular expressions to match",
+     "nombre": "useRegExpMatch",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "elementos": [
+      "pattern",
+      "output"
+     ],
+     "etiqueta": "Cases",
+     "nombre": "casesTable",
+     "obligatorio": true,
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Else",
+     "nombre": "elseOutput",
+     "tipo": "any"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:TextAggregator": {
+   "definicion": true,
+   "descripcion": "Aggregates multiple strings into one text.",
+   "etiqueta": "Text aggregator",
+   "mapper": [
+    {
+     "etiqueta": "Text",
+     "nombre": "value",
+     "tipo": "text"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Row separator",
+     "nombre": "rowSeparator",
+     "tipo": "select",
+     "valores": [
+      "\n",
+      "\t",
+      "other"
+     ]
+    },
+    {
+     "cuando": "rowSeparator = other",
+     "etiqueta": "Separator",
+     "nombre": "otherRowSeparator",
+     "tipo": "text"
+    },
+    {
+     "nombre": "feeder"
+    }
+   ],
+   "tipo": "agregador",
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "util:TextSwitcher": {
+   "definicion": true,
+   "descripcion": "Switches the output based on the input.",
+   "etiqueta": "Switch",
+   "mapper": [
+    {
+     "etiqueta": "Input",
+     "nombre": "input",
+     "tipo": "text"
+    },
+    {
+     "etiqueta": "Use regular expressions to match",
+     "nombre": "useRegExpMatch",
+     "obligatorio": true,
+     "tipo": "boolean"
+    },
+    {
+     "elementos": [
+      "pattern",
+      "output"
+     ],
+     "etiqueta": "Cases",
+     "nombre": "casesTable",
+     "obligatorio": true,
+     "tipo": "array"
+    },
+    {
+     "etiqueta": "Else",
+     "nombre": "elseOutput",
+     "tipo": "text"
+    }
+   ],
+   "obsoleto": true,
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "util:TransformEncoding": {
+   "definicion": true,
+   "descripcion": "Converts a text from one codepage to another.",
+   "etiqueta": "Convert the encoding of a text",
+   "mapper": [
+    {
+     "etiqueta": "Input data",
+     "nombre": "data",
+     "tipo": "buffer"
+    },
+    {
+     "etiqueta": "Input data codepage",
+     "nombre": "cpin",
+     "tipo": "select"
+    },
+    {
+     "etiqueta": "Output data codepage",
+     "nombre": "cpout",
+     "obligatorio": true,
+     "tipo": "select"
+    }
+   ],
+   "parameters": [],
+   "tipo": "transformador",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-adobe-pdf:combinePdfFiles": {
+   "definicion": true,
+   "descripcion": "Combines multiple PDF files into one.",
+   "etiqueta": "Combine PDF files",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:compressPdf": {
+   "definicion": true,
+   "descripcion": "Compress PDFs to reduce the file size prior to performing workflow operations that use bandwidth or memory.",
+   "etiqueta": "Compress PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:convertHtmlToPdfFile": {
+   "definicion": true,
+   "descripcion": "Convert HTML Resources to a PDF File.",
+   "etiqueta": "Convert HTML to PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:convertImageToPdfFile": {
+   "definicion": true,
+   "descripcion": "Converts a file to a PDF file. Available formats: bmp, gif, jpeg, jpg, png, tiff.",
+   "etiqueta": "Convert image to PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:convertPdfToDocument": {
+   "definicion": true,
+   "descripcion": "Export a PDF file into a number of supported formats. The supported formats are doc, docx, pptx, xlsx, rtf.",
+   "etiqueta": "Convert PDF to document",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:convertPdfToImage": {
+   "definicion": true,
+   "descripcion": "Convert a PDF file into supported image formats. Each image file name ends with _(unpadded_page_index_number). For example, a PDF file with 15 pages will genera",
+   "etiqueta": "Convert PDF to image",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:createPdf": {
+   "definicion": true,
+   "descripcion": "Create PDF document from Microsoft Office documents (Word, Excel and PowerPoint) and Image file formats.",
+   "etiqueta": "Convert document to PDF file",
+   "mapper": [
+    {
+     "nombre": "file_data"
+    },
+    {
+     "nombre": "file_name"
+    },
+    {
+     "nombre": "language"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-adobe-pdf:customApiCall": {
+   "definicion": true,
+   "descripcion": "Make a custom HTTP request to PDF Services API",
+   "etiqueta": "Make a custom API call",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:extractTextTable": {
+   "definicion": true,
+   "descripcion": "Extract PDF Content, Tables content and Tables/Figures renditions from a PDF document.",
+   "etiqueta": "Extract text / table",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:generateDocument": {
+   "definicion": true,
+   "descripcion": "Merge Word based templates with input JSON data to create Word and PDF documents.",
+   "etiqueta": "Generate document",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:linearizeAPdfFile": {
+   "definicion": true,
+   "descripcion": "Linearize a PDF Document to create a web-optimized PDF Document which supports incremental access in network environments.",
+   "etiqueta": "Linearize a PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:ocrForAPdfFile": {
+   "definicion": true,
+   "descripcion": "Perform OCR on PDF Document by providing specific language and type.",
+   "etiqueta": "OCR for a PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:pageManipulation": {
+   "definicion": true,
+   "descripcion": "Selectively rotate or delete pages in a PDF document. For example, you can change portrait view to landscape view or remove certain pages from a PDF document.",
+   "etiqueta": "Page manipulation",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:pdfAccessabilityAutoTag": {
+   "definicion": true,
+   "descripcion": "Create a tagged PDF and a report in Microsoft Excel. Automatic tagging provides significant quality improvements over untagged PDF files including more accurate",
+   "etiqueta": "PDF accessibility auto-tag",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:pdfFileProperties": {
+   "definicion": true,
+   "descripcion": "Extract basic information about the document such as page count, pdf version, if the file is encrypted, if the file linearized, if the file contains embedded fi",
+   "etiqueta": "PDF file properties",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:protectAPdfFile": {
+   "definicion": true,
+   "descripcion": "Secure a PDF Document with user or/and owner password and set the restrictions on certain features like printing, editing and copying in the PDF document. You c",
+   "etiqueta": "Protect a PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:removeProtectOfAPdfFile": {
+   "definicion": true,
+   "descripcion": "Remove security from a PDF document. ",
+   "etiqueta": "Remove protect of a PDF File",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-adobe-pdf:splitAPdfFile": {
+   "definicion": true,
+   "descripcion": "Split a PDF document into multiple smaller documents by simply specifying either the number of files, pages per file, or page ranges. ",
+   "etiqueta": "Split a PDF file",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-cvent:addInvitee": {
+   "definicion": true,
+   "descripcion": "Add a contact to an event",
+   "etiqueta": "Add Invitee",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:createMeetingRequest": {
+   "definicion": true,
+   "descripcion": "Add a meeting request to your Cvent account.",
+   "etiqueta": "Create Meeting Request",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:customApiCall": {
+   "definicion": true,
+   "descripcion": "Make a custom HTTP request to Cvent API",
+   "etiqueta": "Custom API Call",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:deleteContact": {
+   "definicion": true,
+   "descripcion": "Delete a contact using contact ID",
+   "etiqueta": "Delete Contact",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:listRecords": {
+   "definicion": true,
+   "descripcion": "Retrieve information about all records of a specific type",
+   "etiqueta": "List records",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:readARecord": {
+   "definicion": true,
+   "descripcion": "Read information about a record using its ID",
+   "etiqueta": "Read a record",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:registerInvitee": {
+   "definicion": true,
+   "descripcion": "Register an invitee for an event using the invitee ID",
+   "etiqueta": "Register Invitee",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-cvent:updateContact": {
+   "definicion": true,
+   "descripcion": "Update a contact using the contact ID",
+   "etiqueta": "Update Contact",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1
+   ]
+  },
+  "workfront-workfront:Delete": {
+   "definicion": true,
+   "descripcion": "Destroy an existing record",
+   "etiqueta": "Delete Record",
+   "mapper": [
+    {
+     "nombre": "ID"
+    },
+    {
+     "nombre": "force_delete"
+    },
+    {
+     "nombre": "object_code"
+    },
+    {
+     "nombre": "wf_async_request"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:Download": {
+   "definicion": true,
+   "descripcion": "Download a document",
+   "etiqueta": "Download Document",
+   "mapper": [
+    {
+     "nombre": "documentID"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    1,
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:convertObject": {
+   "definicion": true,
+   "descripcion": "Convert tasks and issues to projects, issues to tasks.",
+   "etiqueta": "Convert object",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:createARecord": {
+   "definicion": true,
+   "descripcion": "Create a new record and attach custom forms",
+   "etiqueta": "Create a record",
+   "mapper": [
+    {
+     "nombre": "assignedToID"
+    },
+    {
+     "nombre": "fieldNames"
+    },
+    {
+     "nombre": "name"
+    },
+    {
+     "nombre": "object_code"
+    },
+    {
+     "nombre": "percentComplete"
+    },
+    {
+     "nombre": "plannedCompletionDate"
+    },
+    {
+     "nombre": "plannedStartDate"
+    },
+    {
+     "nombre": "projectID"
+    },
+    {
+     "nombre": "duration"
+    },
+    {
+     "nombre": "hasDocuments"
+    },
+    {
+     "nombre": "ownerID"
+    },
+    {
+     "nombre": "work"
+    },
+    {
+     "nombre": "priority"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:createRecordDynamically": {
+   "mapper": [
+    {
+     "nombre": "fieldNames"
+    },
+    {
+     "nombre": "name"
+    },
+    {
+     "nombre": "object_code"
+    },
+    {
+     "nombre": "projectID"
+    }
+   ],
+   "parameters": [
+    {
+     "nombre": "connection"
+    }
+   ],
+   "versiones": [
+    1
+   ],
+   "visto": true
+  },
+  "workfront-workfront:custom": {
+   "definicion": true,
+   "descripcion": "Make a custom HTTP request to the Workfront API",
+   "etiqueta": "Custom API Call",
+   "mapper": [
+    {
+     "nombre": "body"
+    },
+    {
+     "nombre": "headers"
+    },
+    {
+     "nombre": "method"
+    },
+    {
+     "nombre": "qs"
+    },
+    {
+     "nombre": "url"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:getPresignedFileUrl": {
+   "definicion": true,
+   "descripcion": "Get presigned file URLs that can later be used by other APIs",
+   "etiqueta": "Get a Presigned File Url",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:miscAction": {
+   "definicion": true,
+   "descripcion": "Misc Action",
+   "etiqueta": "Misc Action",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:readRelatedRecords": {
+   "definicion": true,
+   "descripcion": "Read Related Records",
+   "etiqueta": "Read Related Records",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:readv2": {
+   "definicion": true,
+   "descripcion": "Read a record and its custom forms",
+   "etiqueta": "Read a record",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:searchv3": {
+   "definicion": true,
+   "descripcion": "Search a records",
+   "etiqueta": "Search",
+   "mapper": [
+    {
+     "nombre": "criteria"
+    },
+    {
+     "nombre": "customFormIds"
+    },
+    {
+     "nombre": "fields"
+    },
+    {
+     "nombre": "limit"
+    },
+    {
+     "nombre": "object_code"
+    },
+    {
+     "nombre": "result_set"
+    },
+    {
+     "nombre": "search_fields"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "busqueda",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:updateARecord": {
+   "definicion": true,
+   "descripcion": "Update an existing record and its custom forms",
+   "etiqueta": "Update a record",
+   "mapper": [
+    {
+     "nombre": "ID"
+    },
+    {
+     "nombre": "durationType"
+    },
+    {
+     "nombre": "fieldNames"
+    },
+    {
+     "nombre": "isWorkRequiredLocked"
+    },
+    {
+     "nombre": "object_code"
+    },
+    {
+     "nombre": "work"
+    },
+    {
+     "nombre": "workRequired"
+    },
+    {
+     "nombre": "description"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:updateEventsPayloadVersion": {
+   "definicion": true,
+   "descripcion": "Update all existing Workfront event subscriptions version",
+   "etiqueta": "Update Events Payload Version",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:uploadLargeDocument": {
+   "definicion": true,
+   "descripcion": "Upload Document",
+   "etiqueta": "Upload Document",
+   "mapper": [
+    {
+     "nombre": "ID"
+    },
+    {
+     "nombre": "data"
+    },
+    {
+     "nombre": "fileName"
+    },
+    {
+     "nombre": "object_code"
+    }
+   ],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    }
+   ],
+   "tipo": "accion",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:watchEvents": {
+   "definicion": true,
+   "descripcion": "Watch Events",
+   "etiqueta": "Watch Events",
+   "instantaneo": true,
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Webhook",
+     "nombre": "webhook",
+     "obligatorio": true,
+     "tipo": "hook"
+    },
+    {
+     "cuando": "según webhook",
+     "defecto": 2,
+     "etiqueta": "Maximum number of returned events",
+     "nombre": "maxResults",
+     "tipo": "uinteger"
+    },
+    {
+     "nombre": "hook"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  },
+  "workfront-workfront:watchFieldUpdates": {
+   "definicion": true,
+   "descripcion": "Start a scenario when a specific field is updated",
+   "etiqueta": "Watch Field",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Record Type",
+     "nombre": "object_code",
+     "tipo": "select",
+     "valores": [
+      "ASSGN",
+      "HOUR",
+      "OPTASK",
+      "PORT",
+      "PRGM",
+      "PROJ",
+      "TASK",
+      "TSHET",
+      "USER"
+     ]
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 20,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ]
+  },
+  "workfront-workfront:watchRecords": {
+   "definicion": true,
+   "descripcion": "Start a scenario when a record is created or updated",
+   "etiqueta": "Watch Record",
+   "mapper": [],
+   "parameters": [
+    {
+     "etiqueta": "Connection",
+     "nombre": "connection",
+     "obligatorio": true,
+     "tipo": "account"
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Filter",
+     "nombre": "filter",
+     "tipo": "select",
+     "valores": [
+      "new",
+      "update",
+      "all"
+     ]
+    },
+    {
+     "cuando": "filter = new",
+     "etiqueta": "Record Type",
+     "nombre": "object_code",
+     "tipo": "select",
+     "valores": [
+      "BLIN",
+      "BILL",
+      "CMPY",
+      "DOCU",
+      "DOCFDR",
+      "DOCREQ",
+      "DOCV",
+      "EXPNS",
+      "GROUP",
+      "OPTASK",
+      "ITRN",
+      "ROLE",
+      "JRNLE",
+      "MPATH",
+      "NOTE",
+      "PORT",
+      "PRGM",
+      "PROJ",
+      "TASK",
+      "TMPL",
+      "TTSK",
+      "TSHET",
+      "USER"
+     ]
+    },
+    {
+     "cuando": "según connection",
+     "etiqueta": "Optional Filter",
+     "nombre": "query",
+     "tipo": "text"
+    },
+    {
+     "cuando": "según connection",
+     "defecto": 20,
+     "etiqueta": "Limit",
+     "nombre": "limit",
+     "tipo": "uinteger"
+    },
+    {
+     "nombre": "fields"
+    }
+   ],
+   "tipo": "disparador",
+   "versiones": [
+    2
+   ],
+   "visto": true
+  }
+ },
+ "no_existen": {
+  "builtin:BasicIterator": "builtin:BasicFeeder",
+  "builtin:ErrorHandler": "la clave onerror con una directiva al final",
+  "workfront-workfront:create": "workfront-workfront:createARecord",
+  "workfront:ActionIssue": "workfront-workfront:createARecord",
+  "workfront:searchv3": "workfront-workfront:searchv3"
+ }
+}

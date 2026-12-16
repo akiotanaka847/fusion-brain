@@ -1,0 +1,346 @@
+{
+  "name": "PLANTILLA Herramienta para un agente: crear una solicitud",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": null,
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Recibe la llamada del agente"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "workfront-workfront:custom",
+      "version": 2,
+      "parameters": {
+        "connection": null
+      },
+      "mapper": {
+        "url": "optask/search",
+        "method": "GET",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [
+          {
+            "key": "projectID",
+            "value": "ID_DEL_PROYECTO"
+          },
+          {
+            "key": "extRefID",
+            "value": "{{1.clave}}"
+          },
+          {
+            "key": "fields",
+            "value": "ID,name"
+          },
+          {
+            "key": "$$LIMIT",
+            "value": "1"
+          }
+        ],
+        "body": ""
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "¿Esa clave ya se procesó?"
+        }
+      },
+      "onerror": [
+        {
+          "id": 20,
+          "module": "gateway:WebhookRespond",
+          "version": 1,
+          "parameters": {},
+          "mapper": {
+            "status": "502",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": "{\"ok\": false, \"error\": \"No se pudo consultar. Reintentar con la misma clave.\"}"
+          },
+          "metadata": {
+            "designer": {
+              "x": 300,
+              "y": 300,
+              "name": "Error de lectura"
+            }
+          }
+        },
+        {
+          "id": 21,
+          "module": "builtin:Ignore",
+          "version": 1,
+          "parameters": {},
+          "mapper": null,
+          "metadata": {
+            "designer": {
+              "x": 600,
+              "y": 300,
+              "name": "Termina sin apagar el escenario"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "parameters": {
+        "else": 2
+      },
+      "mapper": null,
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Decide qué hacer"
+        }
+      },
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 4,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": "200",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\"ok\": true, \"repetido\": true, \"id\": \"{{get(map(2.body.data; \"ID\"); 1)}}\"}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": -300,
+                  "name": "Devuelve lo ya creado"
+                }
+              },
+              "filter": {
+                "name": "Ya existía",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{1.clave}}",
+                      "o": "exist"
+                    },
+                    {
+                      "a": "{{length(2.body.data)}}",
+                      "o": "number:greater",
+                      "b": "0"
+                    }
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 5,
+              "module": "jsonata:JSONata",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "data": {
+                  "titulo": "{{1.titulo}}",
+                  "detalle": "{{1.detalle}}",
+                  "clave": "{{1.clave}}"
+                },
+                "expression": "$string({\"projectID\": \"ID_DEL_PROYECTO\", \"name\": titulo, \"description\": detalle, \"extRefID\": clave})",
+                "stringifyOutput": "false"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": 0,
+                  "name": "Arma la solicitud"
+                }
+              },
+              "filter": {
+                "name": "Es nueva y viene completa",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{1.clave}}",
+                      "o": "text:pattern",
+                      "b": "^[A-Za-z0-9_-]{8,64}$"
+                    },
+                    {
+                      "a": "{{1.titulo}}",
+                      "o": "exist"
+                    },
+                    {
+                      "a": "{{length(2.body.data)}}",
+                      "o": "number:equal",
+                      "b": "0"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "id": 6,
+              "module": "workfront-workfront:custom",
+              "version": 2,
+              "parameters": {
+                "connection": null
+              },
+              "mapper": {
+                "url": "optask",
+                "method": "POST",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "qs": [],
+                "body": "{{5.output}}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 1200,
+                  "y": 0,
+                  "name": "Crea la solicitud"
+                }
+              },
+              "onerror": [
+                {
+                  "id": 60,
+                  "module": "gateway:WebhookRespond",
+                  "version": 1,
+                  "parameters": {},
+                  "mapper": {
+                    "status": "502",
+                    "headers": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\"ok\": false, \"error\": \"No se pudo crear. Reintentar con la misma clave.\"}"
+                  },
+                  "metadata": {
+                    "designer": {
+                      "x": 1200,
+                      "y": 300,
+                      "name": "Error al crear"
+                    }
+                  }
+                },
+                {
+                  "id": 61,
+                  "module": "builtin:Ignore",
+                  "version": 1,
+                  "parameters": {},
+                  "mapper": null,
+                  "metadata": {
+                    "designer": {
+                      "x": 1500,
+                      "y": 300,
+                      "name": "Termina sin apagar el escenario"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": "201",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\"ok\": true, \"repetido\": false, \"id\": \"{{6.body.data.ID}}\"}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 1500,
+                  "y": 0,
+                  "name": "Devuelve el ID"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 8,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": "400",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\"ok\": false, \"error\": \"Hacen falta clave (8 a 64 letras, números, guion) y titulo.\"}"
+              },
+              "metadata": {
+                "designer": {
+                  "x": 900,
+                  "y": 600,
+                  "name": "Dice qué corregir"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}
