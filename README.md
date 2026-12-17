@@ -1,12 +1,14 @@
 # Fusion Brain
 
-Un cerebro de **Adobe Workfront Fusion** para Claude Code. Construye flujos simples o complejos y los entrega en JSON listo para importar, o los desarrolla directamente en Fusion. Analiza blueprints y encuentra sus cuellos de botella, conecta APIs, integra agentes de IA, guía al desarrollador paso a paso, y **aprende** de lo que se le va enseñando.
+A brain for **Adobe Workfront Fusion**, built for Claude Code. It builds simple or complex flows and hands them over as JSON ready to import, or builds them directly in Fusion. It analyzes blueprints and finds their bottlenecks, connects APIs, brings in AI agents, guides the developer step by step, and **learns** from what you teach it.
+
+The agent's guides, the tool's subcommands (`validar`, `aprender`, `privado`) and its output are written in Spanish.
 
 ---
 
-## Instalar
+## Install
 
-Hace falta Claude Code (terminal o la pestaña Code de la app de escritorio), Python 3.9 o superior, y git.
+You need Claude Code (the terminal, or the Code tab of the desktop app), Python 3.9 or later, and git.
 
 ```bash
 claude plugin marketplace add akiotanaka847/fusion-brain
@@ -16,9 +18,9 @@ claude plugin marketplace add akiotanaka847/fusion-brain
 claude plugin install fusion-brain@fusion-brain
 ```
 
-Reinicia Claude Code.
+Restart Claude Code.
 
-**Para que trabaje dentro de tu Fusion** (opcional). Cada persona entra con su propia cuenta de Adobe:
+**To let it work inside your Fusion** (optional). Each person signs in with their own Adobe account:
 
 ```bash
 claude mcp add --scope user --transport http fusion-mcp https://mcp.fusion.adobe.com/mcp
@@ -28,15 +30,15 @@ claude mcp add --scope user --transport http fusion-mcp https://mcp.fusion.adobe
 claude mcp add --scope user --transport http workfront https://mcp.workfront.adobe.com/mcp/v1/workfront
 ```
 
-Después, dentro de Claude Code, `/mcp` para iniciar sesión. Los administradores de Fusion y de Workfront deciden si se permite escribir.
+Then run `/mcp` inside Claude Code to sign in. Your Fusion and Workfront admins decide whether writing is allowed.
 
-| | Sin conexión | Con conexión |
+| | Not connected | Connected |
 | --- | --- | --- |
-| Construir | Entrega el blueprint en JSON, revisado, con lo que hay que elegir al importar | Lo valida contra tu equipo, lo prueba en un escenario descartable y lo publica con tu aprobación |
-| Analizar | El JSON que le pegues | Cualquier escenario tuyo, con sus ejecuciones y operaciones reales |
-| Diagnosticar | Con lo que le cuentes | Lee ejecuciones, bundles, colas y conexiones |
+| Build | Hands over a reviewed JSON blueprint, plus what you have to pick when you import it | Validates it against your team, tests it in a throwaway scenario, and publishes it once you approve |
+| Analyze | The JSON you paste | Any of your scenarios, with its real runs and operations |
+| Troubleshoot | Based on what you tell it | Reads runs, bundles, queues and connections |
 
-**Actualizar:**
+**Update:**
 
 ```bash
 claude plugin marketplace update fusion-brain
@@ -46,92 +48,92 @@ claude plugin marketplace update fusion-brain
 claude plugin update fusion-brain@fusion-brain
 ```
 
-Lo que el cerebro aprendió en tu máquina vive en `~/.fusion-brain` y no se pierde al actualizar.
+What the brain learned on your machine lives in `~/.fusion-brain` and survives updates.
 
 ---
 
-## Usar
+## Use
 
-Habla normal; Claude lo activa solo cuando el tema es Fusion. O llámalo:
+Just talk; Claude brings it in on its own when the topic is Fusion. Or call it:
 
-| Para | Escribe |
+| To | Type |
 | --- | --- |
-| Que te guíe | `/fusion-brain:fusion no sé cómo empezar` |
-| Construir | `/fusion-brain:fusion cuando entre una solicitud, créala en el CRM y deja el ID en Workfront` |
-| Analizar | `/fusion-brain:fusion analiza este blueprint, 200 ítems y 30 eventos al día` y pega el JSON |
-| Conectar | `/fusion-brain:fusion conecta Fusion con una API que usa OAuth 2.0` |
-| Agentes de IA | `/fusion-brain:fusion quiero que un agente cree solicitudes sin ver credenciales` |
-| Diagnosticar | `/fusion-brain:fusion mi escenario corrió en verde y no escribió nada` |
-| Enseñarle | `/fusion-brain:aprender` y el archivo, el texto o la lección |
+| Get guidance | `/fusion-brain:fusion I don't know where to start` |
+| Build | `/fusion-brain:fusion when a request comes in, create it in the CRM and store the ID in Workfront` |
+| Analyze | `/fusion-brain:fusion analyze this blueprint, 200 items and 30 events a day` and paste the JSON |
+| Connect | `/fusion-brain:fusion connect Fusion to an API that uses OAuth 2.0` |
+| AI agents | `/fusion-brain:fusion I want an agent to create requests without seeing credentials` |
+| Troubleshoot | `/fusion-brain:fusion my scenario ran green and wrote nothing` |
+| Teach it | `/fusion-brain:aprender` plus the file, the text or the lesson |
 
 ---
 
-## Cómo aprende
+## How it learns
 
-| Le das | Aprende |
+| You give it | It learns |
 | --- | --- |
-| Un export de un escenario | Los módulos que usa, su versión y sus campos. Solo nombres: nunca valores |
-| La respuesta de `fusion_apps_get` | Una app completa, con los campos obligatorios y sus opciones |
-| Un documento, una reunión, un error resuelto | Las lecciones que sirven a otro, una por una, con su fuente |
-| "Ponte al día con Adobe" | Baja la documentación oficial y dice qué cambió, también lo que Adobe **borró** |
+| A scenario export | The modules it uses, their version and their fields. Names only, never values |
+| The response from `fusion_apps_get` | A whole app, with its required fields and their options |
+| A document, a meeting, a solved error | The lessons that help someone else, one at a time, each with its source |
+| "Catch up with Adobe" | Downloads the official documentation and reports what changed, including what Adobe **removed** |
 
-Tres reglas lo mantienen confiable:
+Three rules keep it reliable:
 
-1. **Nada entra sin fuente.** Lo de Adobe lleva la página, lo probado lleva qué se probó, y lo que alguien contó queda "por verificar" hasta que se pruebe.
-2. **No acumula contradicciones.** Si una nota se parece a otra, obliga a compararlas y a retirar la que ya no vale.
-3. **No guarda lo que no debe.** Rechaza credenciales, URL de webhooks, correos, IDs y dominios de instancias. Los nombres de tus clientes no los puede adivinar: escríbelos en `~/.fusion-brain/privado.txt`, uno por línea, y también los rechaza. Esa lista no sale de tu máquina.
+1. **Nothing gets in without a source.** Adobe facts carry the page, tested facts carry what was tested, and what someone said stays "to be verified" until it is tested.
+2. **It does not pile up contradictions.** If a note looks like an existing one, it makes you compare them and retire the one that no longer holds.
+3. **It does not keep what it shouldn't.** It rejects credentials, webhook URLs, emails, IDs and instance domains. It cannot guess your clients' names: write them in `~/.fusion-brain/privado.txt`, one per line, and it rejects those too. That list never leaves your machine.
 
-Lo aprendido queda en la máquina de cada quien. Para que le llegue a todo el equipo:
+What it learns stays on each person's machine. To share it with the whole team:
 
 ```bash
 python3 plugins/fusion-brain/herramientas/cerebro.py aprender compartir --repo .
 ```
 
-Eso deja los cambios listos en tu copia del repositorio, sin las apps propias de un cliente ni los campos que nombró una cuenta. Se revisan con `cerebro.py privado .`, que tiene que dar 0 hallazgos, y con `git diff`; se sube `version` en `plugins/fusion-brain/.claude-plugin/plugin.json` y se abre un pull request.
+That leaves the changes ready in your copy of the repository, without apps that belong to a client or fields an account named. Review them with `cerebro.py privado .`, which must report 0 findings, and with `git diff`; then bump `version` in `plugins/fusion-brain/.claude-plugin/plugin.json` and open a pull request.
 
 ---
 
-## Qué trae
+## What's inside
 
-| Ruta en `plugins/fusion-brain/` | Qué es |
+| Path in `plugins/fusion-brain/` | What it is |
 | --- | --- |
-| [`agents/fusion-experto.md`](plugins/fusion-brain/agents/fusion-experto.md) | El agente: cómo construir, analizar, diagnosticar, conectar, guiar y aprender |
-| [`skills/`](plugins/fusion-brain/skills/) | Los comandos `/fusion-brain:fusion` y `/fusion-brain:aprender` |
-| [`conocimiento/`](plugins/fusion-brain/conocimiento/) | Guías: blueprint, mapeo, plataforma, conexiones y APIs, Workfront, IA y agentes, servidores MCP |
-| [`catalogo/modulos.json`](plugins/fusion-brain/catalogo/modulos.json) | 120 apps y 165 módulos de Fusion con sus nombres internos. 12 apps tienen todos sus campos |
-| [`plantillas/`](plugins/fusion-brain/plantillas/) | Ocho blueprints para partir: webhook, programado, lote, paginación, cadena, IA con revisión, herramienta para un agente |
-| [`herramientas/cerebro.py`](plugins/fusion-brain/herramientas/cerebro.py) | Validador de blueprints, catálogo, buscador de la documentación de Adobe y aprendizaje. Sin dependencias |
+| [`agents/fusion-experto.md`](plugins/fusion-brain/agents/fusion-experto.md) | The agent: how to build, analyze, troubleshoot, connect, guide and learn |
+| [`skills/`](plugins/fusion-brain/skills/) | The `/fusion-brain:fusion` and `/fusion-brain:aprender` commands |
+| [`conocimiento/`](plugins/fusion-brain/conocimiento/) | Guides: blueprint, mapping, platform, connections and APIs, Workfront, AI and agents, MCP servers |
+| [`catalogo/modulos.json`](plugins/fusion-brain/catalogo/modulos.json) | 120 apps and 165 Fusion modules with their internal names. 12 apps have all their fields |
+| [`plantillas/`](plugins/fusion-brain/plantillas/) | Eight starter blueprints: webhook, scheduled, batch, pagination, chain, AI with review, tool for an agent |
+| [`herramientas/cerebro.py`](plugins/fusion-brain/herramientas/cerebro.py) | Blueprint validator, catalog, Adobe documentation search and learning. No dependencies |
 
-Se puede usar sin Claude:
+You can use it without Claude:
 
 ```bash
-python3 plugins/fusion-brain/herramientas/cerebro.py validar mi-blueprint.json --items 200 --eventos 30
+python3 plugins/fusion-brain/herramientas/cerebro.py validar my-blueprint.json --items 200 --eventos 30
 ```
 
-## Qué tan probado está
+## How well tested it is
 
-- El validador se corrió sobre 179 blueprints que Fusion había aceptado: ningún falso error de estructura. Los errores que marcó eran fallos reales de esos flujos.
-- Cada regla del validador tiene una prueba que la dispara ([`pruebas/`](pruebas/)).
-- Las expresiones de las plantillas se probaron con el motor real de JSONata y entradas hostiles.
-- **Las plantillas todavía no corrieron dentro de una instancia de Fusion.** Trátalas como cualquier flujo nuevo: prueba primero en un escenario descartable.
-- El catálogo sale de una instancia; según tu licencia puede haber apps que no tengas.
+- The validator was run on 179 blueprints that Fusion had accepted: no false structure errors. The errors it flagged were real bugs in those flows.
+- Every validator rule has a test that triggers it ([`pruebas/`](pruebas/)).
+- The template expressions were tested with the real JSONata engine and hostile inputs.
+- **The templates have not run inside a Fusion instance yet.** Treat them like any new flow: test first in a throwaway scenario.
+- The catalog comes from one instance; depending on your license, some apps may not be available to you.
 
 ```bash
 python3 -m unittest discover -s pruebas
 ```
 
-[`execution/eval-agente/`](execution/eval-agente/) tiene un blueprint con doce problemas plantados para comprobar que el agente los explica bien.
+[`execution/eval-agente/`](execution/eval-agente/) has a blueprint with twelve planted problems, to check that the agent explains them well.
 
 ---
 
-## Codex y otros agentes
+## Codex and other agents
 
-Leen [`AGENTS.md`](AGENTS.md), que apunta al mismo cerebro: [`docs/instalar-cerebro-codex.md`](docs/instalar-cerebro-codex.md).
+They read [`AGENTS.md`](AGENTS.md), which points to the same brain: [`docs/instalar-cerebro-codex.md`](docs/instalar-cerebro-codex.md) (in Spanish).
 
-## Seguridad
+## Security
 
-El repositorio es público y solo lleva lógica: cómo se arma un flujo y cómo se comportan Fusion y Workfront. No entran credenciales, URL de webhooks, IDs, nombres de clientes o de personas, ni datos reales. Cada cambio pasa por un control automático que revisa todos los archivos. Nada se publica en Fusion sin aprobación explícita.
+The repository is public and holds only logic: how a flow is built and how Fusion and Workfront behave. No credentials, webhook URLs, IDs, client or people names, or real data go in. Every change goes through an automatic check that scans all the files. Nothing is published to Fusion without explicit approval.
 
-## Licencia
+## License
 
-[MIT](LICENSE) © 2026 Akio Tanaka. La documentación de Adobe no está copiada aquí: cada quien la baja de los repositorios públicos de Adobe (`AdobeDocs`, licencia MIT).
+[MIT](LICENSE) © 2026 Akio Tanaka. Adobe's documentation is not copied here: each person downloads it from Adobe's public repositories (`AdobeDocs`, MIT license).
